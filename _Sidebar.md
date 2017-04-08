@@ -3,3 +3,4 @@
 * [Linear Regression](https://github.com/mohendra/My_Projects/tree/master/LR)
 * [Naive Bayes](https://github.com/mohendra/My_Projects/tree/master/Naive_Bayes)
 * [Random Forest](https://github.com/mohendra/My_Projects/tree/master/Random_Forest)
+* [TensorFlow codes](https://github.com/mohendra/My_Projects/tree/master/TF)
