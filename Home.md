@@ -2,5 +2,11 @@
 [My_Projects](https://github.com/mohendra/My_Projects) is basically a machine learning tutorial project. Where I am trying to share the basic of the machine learning concepts as well as ongoing researches in deep learning.
 
 ## Contents:
-[1] [Decision Tree](https://github.com/mohendra/My_Projects/tree/master/Decision_Tree) : The decision tree algorithm from scratch. 
+* [Decision Tree](https://github.com/mohendra/My_Projects/tree/master/Decision_Tree)
+* [Kaggle competition](https://github.com/mohendra/My_Projects/tree/master/Kaggle)
+* [Linear Regression](https://github.com/mohendra/My_Projects/tree/master/LR)
+* [Naive Bayes](https://github.com/mohendra/My_Projects/tree/master/Naive_Bayes)
+* [Random Forest](https://github.com/mohendra/My_Projects/tree/master/Random_Forest)
+* [TensorFlow codes](https://github.com/mohendra/My_Projects/tree/master/TF)
+* [Python codes](https://github.com/mohendra/My_Projects/tree/ma 
   
